@@ -1,0 +1,1137 @@
+<!doctype html>
+<html lang="en-US">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Connip | Control Layer for Enterprise AI Agents</title>
+    <meta
+      name="description"
+      content="Connip centralizes visibility, governance, and operational scoring for enterprise AI agents, sub-agents, and autonomous teams."
+    />
+    <meta property="og:title" content="Connip | Multi-Agent Orchestration & Governance" />
+    <meta
+      property="og:description"
+      content="Move from AI experimentation to enterprise orchestration with real-time scoring, global visibility, and structured governance."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="en_US" />
+    <meta name="theme-color" content="#0a1228" />
+    <meta name="color-scheme" content="dark light" />
+    <link rel="canonical" href="https://connip.ai/en" />
+    <link rel="alternate" hreflang="en" href="https://connip.ai/en" />
+    <link rel="alternate" hreflang="es" href="https://connip.ai/es" />
+    <link rel="alternate" hreflang="pt-BR" href="https://connip.ai/pt-br" />
+    <link rel="alternate" hreflang="x-default" href="https://connip.ai/en" />
+    <link rel="preconnect" href="https://api.fontshare.com" />
+    <link
+      rel="preload"
+      href="https://api.fontshare.com/v2/css?f[]=satoshi@700,500,400&f[]=cabinet-grotesk@800&f[]=jet-brains-mono@400&display=swap"
+      as="style"
+      onload="this.onload=null;this.rel='stylesheet'"
+    />
+    <noscript>
+      <link
+        rel="stylesheet"
+        href="https://api.fontshare.com/v2/css?f[]=satoshi@700,500,400&f[]=cabinet-grotesk@800&f[]=jet-brains-mono@400&display=swap"
+      />
+    </noscript>
+    <script>
+      window.CONNIP_LEAD_ENDPOINT = "https://api.connip.ai/v1/leads";
+      window.CONNIP_LEAD_FALLBACK_ENDPOINT = "https://hooks.connip.ai/lead-fallback";
+      window.CONNIP_CALENDAR_URL = "https://cal.com/connip/demo";
+      window.CONNIP_ANALYTICS_REPLAY_SRC = "";
+      window.CONNIP_HEATMAP_SRC = "";
+    </script>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="theme-dark portal-clone" data-initial-lang="en-US">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <div id="scroll-progress" aria-hidden="true"></div>
+    <div class="bg-orb orb-1" aria-hidden="true"></div>
+    <div class="bg-orb orb-2" aria-hidden="true"></div>
+    <div class="grid-overlay" aria-hidden="true"></div>
+
+    <header class="topbar">
+      <a class="brand" href="#inicio" aria-label="Connip home" data-track="brand_home">
+        <span class="brand-mark" aria-hidden="true">◉</span>
+        <span>Connip</span>
+      </a>
+
+      <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="main-nav" data-track="menu_toggle">
+        Menu
+      </button>
+
+      <nav id="main-nav" class="nav">
+        <a href="#capabilities" data-i18n="nav.platform" data-track="nav_platform">Features</a>
+        <a href="#global-enterprise" data-i18n="nav.capabilities" data-track="nav_capabilities">Solutions</a>
+        <a href="#future" data-i18n="nav.framework" data-track="nav_framework">Framework</a>
+        <a href="#portal" data-i18n="nav.executives" data-track="nav_executives">Company</a>
+        <a href="#portal" data-i18n="nav.portal" data-track="nav_portal">Portal</a>
+        <a class="btn btn-sm btn-solid" href="#contato" data-i18n="nav.demo" data-track="nav_demo">Book demo</a>
+      </nav>
+
+      <div class="top-controls">
+        <button id="theme-toggle" class="theme-toggle" type="button" aria-pressed="true" data-i18n="theme.dark" data-track="theme_toggle">
+          Dark mode
+        </button>
+        <div class="lang-switch" role="group" aria-label="Language selector">
+          <button class="lang-btn active" type="button" data-lang="en-US" data-track="lang_en">EN</button>
+          <button class="lang-btn" type="button" data-lang="es" data-track="lang_es">ES</button>
+          <button class="lang-btn" type="button" data-lang="pt-BR" data-track="lang_pt">PT</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="site-main" id="main-content" tabindex="-1">
+      <section id="inicio" class="hero section" data-module="hero">
+        <div class="hero-copy reveal">
+          <p class="eyebrow" data-i18n="hero.eyebrow">Meet Connip</p>
+          <div class="hero-status" aria-live="polite">
+            <span data-i18n="status.label">System Status</span>
+            <strong data-i18n="status.value">Operational v4.2</strong>
+          </div>
+          <h1>
+            <span data-i18n="hero.titleA">The Control Layer for</span><br />
+            <span class="gradient-text" data-i18n="hero.titleB">Enterprise AI Agents</span>
+          </h1>
+          <p class="lead" data-i18n="hero.lead">
+            Your company does not need one more disconnected copilot. It needs operational control,
+            structured governance, and measurable intelligence to scale autonomous systems safely.
+          </p>
+
+          <div class="hero-cta">
+            <a class="btn btn-solid" href="#plataforma" data-i18n="hero.ctaPrimary" data-track="hero_primary_cta">See It In Action</a>
+            <button class="btn btn-ghost" type="button" id="open-calendar" data-i18n="hero.ctaCalendar" data-track="hero_calendar_cta">
+              Book Demo
+            </button>
+          </div>
+
+          <ul class="proof-list" aria-label="Main platform pillars">
+            <li data-i18n="hero.proof1">Global visibility across agents and sub-agents</li>
+            <li data-i18n="hero.proof2">Real-time operational scoring</li>
+            <li data-i18n="hero.proof3">Structured multi-agent governance</li>
+          </ul>
+
+          <div class="mini-metrics" aria-label="Operational indicators">
+            <div>
+              <p data-i18n="hero.metricTeams">Active Teams</p>
+              <strong>27</strong>
+            </div>
+            <div>
+              <p data-i18n="hero.metricResolved">Resolved Incidents</p>
+              <strong>765</strong>
+            </div>
+            <div>
+              <p data-i18n="hero.metricCompliance">Policy Compliance</p>
+              <strong>98.4%</strong>
+            </div>
+          </div>
+        </div>
+
+        <aside class="command-center portal-hide reveal state-normal" id="command-center" data-demo-state="normal" aria-label="Connip command center preview">
+          <div class="cc-shell">
+            <div class="cc-top">
+              <p>Connip</p>
+              <div class="cc-search">
+                <span aria-hidden="true">⌕</span>
+                <span data-i18n="cc.search">Search agents...</span>
+              </div>
+              <div class="cc-status" aria-live="polite">
+                <span data-i18n="cc.modeLabel">Mode</span>
+                <strong id="demo-mode" data-i18n="cc.modeNormal">Normal</strong>
+              </div>
+              <button
+                id="demo-toggle"
+                class="demo-toggle on"
+                type="button"
+                aria-pressed="true"
+                data-i18n="cc.autoOn"
+                data-track="command_center_auto_toggle"
+              >
+                Auto Demo ON
+              </button>
+              <div class="cc-icons" aria-hidden="true">
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+            </div>
+
+            <div class="cc-tabs">
+              <span class="active" data-i18n="cc.tabOverview">Overview</span>
+              <span data-i18n="cc.tabAgents">Agents</span>
+              <span data-i18n="cc.tabSubAgents">Sub-Agents</span>
+              <span data-i18n="cc.tabTeams">Teams</span>
+            </div>
+
+            <div class="cc-grid">
+              <aside class="cc-sidebar">
+                <div class="cc-block">
+                  <p class="cc-block-title" data-i18n="cc.globalCompany">Global Company</p>
+                  <ul>
+                    <li>North Region</li>
+                    <li>South Region</li>
+                    <li>Central Region</li>
+                  </ul>
+                </div>
+                <div class="cc-block">
+                  <ul>
+                    <li>CorpTech</li>
+                    <li>FinSecure</li>
+                    <li>HealthNet</li>
+                  </ul>
+                </div>
+                <div class="cc-block small">
+                  <ul>
+                    <li>Team Alpha</li>
+                    <li>Team Beta</li>
+                    <li>Team Sigma</li>
+                  </ul>
+                </div>
+              </aside>
+
+              <div class="cc-main">
+                <div class="kpi-grid">
+                  <article>
+                    <p data-i18n="cc.kpiTotal">Total Agents</p>
+                    <strong data-number="126">0</strong>
+                  </article>
+                  <article>
+                    <p data-i18n="cc.kpiSub">Sub-Agents</p>
+                    <strong data-number="314">0</strong>
+                  </article>
+                  <article>
+                    <p data-i18n="cc.kpiTeams">Agent Teams</p>
+                    <strong data-number="27">0</strong>
+                  </article>
+                  <article>
+                    <p data-i18n="cc.kpiOnline">Online Agents</p>
+                    <strong data-number="124">0</strong>
+                  </article>
+                </div>
+
+                <div class="cc-panels">
+                  <section class="map-box panel-box">
+                    <p data-i18n="cc.mapTitle">Map of Agents</p>
+                    <svg viewBox="0 0 400 165" role="img" aria-label="Map with agent clusters">
+                      <path d="M26 66l37-16 29 10 43-8 24 11 28-9 35 5 37-14 30 9 27 25-19 17-36 8-59-4-24 15-44-8-37 5-34-17-34 2z" />
+                      <circle class="map-ping" cx="74" cy="70" r="5" />
+                      <circle class="map-ping" cx="152" cy="67" r="5" />
+                      <circle class="map-ping" cx="226" cy="62" r="5" />
+                      <circle class="map-ping" cx="289" cy="81" r="5" />
+                    </svg>
+                    <div class="region-row">
+                      <span>North 4.5</span>
+                      <span>South 5.9</span>
+                      <span>Central 6.2</span>
+                      <span>Europe 6.4</span>
+                    </div>
+                  </section>
+
+                  <section class="team-cards panel-box">
+                    <article>
+                      <header>
+                        <p>CorpTech Team</p>
+                        <strong id="risk-score">5.7</strong>
+                        <span class="risk-badge" id="risk-level-badge">Low</span>
+                      </header>
+                      <div class="tiny-bars">
+                        <span style="--h: 65%"></span>
+                        <span style="--h: 52%"></span>
+                        <span style="--h: 41%"></span>
+                        <span style="--h: 28%"></span>
+                      </div>
+                    </article>
+                    <article>
+                      <header>
+                        <p>FinSecure Group</p>
+                        <strong>4.9</strong>
+                      </header>
+                      <div class="tiny-bars">
+                        <span style="--h: 54%"></span>
+                        <span style="--h: 64%"></span>
+                        <span style="--h: 47%"></span>
+                        <span style="--h: 33%"></span>
+                      </div>
+                    </article>
+                    <article>
+                      <header>
+                        <p>HealthNet Squad</p>
+                        <strong>6.3</strong>
+                      </header>
+                      <div class="tiny-bars">
+                        <span style="--h: 72%"></span>
+                        <span style="--h: 53%"></span>
+                        <span style="--h: 49%"></span>
+                        <span style="--h: 30%"></span>
+                      </div>
+                    </article>
+                  </section>
+
+                  <section class="subagents-box panel-box">
+                    <p data-i18n="cc.subagentsTitle">Top Sub-Agents</p>
+                    <div class="sub-row">
+                      <span>North Region</span>
+                      <div><i style="--w: 68%"></i></div>
+                      <b>4.5</b>
+                    </div>
+                    <div class="sub-row">
+                      <span>South Region</span>
+                      <div><i style="--w: 59%"></i></div>
+                      <b>5.9</b>
+                    </div>
+                    <div class="sub-row">
+                      <span>Central Region</span>
+                      <div><i style="--w: 73%"></i></div>
+                      <b>6.2</b>
+                    </div>
+                    <div class="sub-row">
+                      <span>SP Branch</span>
+                      <div><i style="--w: 61%"></i></div>
+                      <b>6.4</b>
+                    </div>
+                  </section>
+
+                  <section class="feed-box panel-box">
+                    <div class="feed-title">
+                      <p data-i18n="cc.activityTitle">Recent Team Activities</p>
+                      <span data-i18n="cc.live">Live</span>
+                    </div>
+                    <ul id="ops-feed">
+                      <li><span>Critical vulnerabilities remediated - Team Alpha</span><time>5 min</time></li>
+                      <li><span>New incident alert - CorpTech Team</span><time>20 min</time></li>
+                      <li><span>Scan completed - FinSecure Group</span><time>1 h</time></li>
+                      <li><span>Policy updated - HealthNet Squad</span><time>2 h</time></li>
+                    </ul>
+                  </section>
+
+                  <section class="alerts-box panel-box">
+                    <div class="alerts-head">
+                      <p data-i18n="cc.alertsTitle">General Alerts</p>
+                      <span data-i18n="cc.alertsPeriod">Last 6 months</span>
+                    </div>
+                    <div class="alert-metrics">
+                      <div><strong data-number="312">0</strong><span data-i18n="cc.alertOpen">Open</span></div>
+                      <div><strong data-number="128">0</strong><span data-i18n="cc.alertProgress">In progress</span></div>
+                      <div><strong data-number="765">0</strong><span data-i18n="cc.alertResolved">Resolved</span></div>
+                    </div>
+                    <svg id="alert-chart" viewBox="0 0 600 170" role="img" aria-label="Alerts trend chart">
+                      <defs>
+                        <linearGradient id="lineGrad" x1="0" y1="0" x2="1" y2="0">
+                          <stop offset="0%" stop-color="#7edcff"></stop>
+                          <stop offset="100%" stop-color="#7cf7c9"></stop>
+                        </linearGradient>
+                      </defs>
+                      <polyline id="alert-line" points="20,95 110,62 200,88 290,70 380,74 470,104 560,82"></polyline>
+                      <circle id="alert-dot" cx="560" cy="82" r="5"></circle>
+                    </svg>
+                  </section>
+                </div>
+              </div>
+            </div>
+          </div>
+        </aside>
+        <div class="hero-orbital reveal" aria-hidden="true">
+          <span class="ring ring-a"></span>
+          <span class="ring ring-b"></span>
+          <span class="ring ring-c"></span>
+          <span class="node node-core"></span>
+          <span class="node node-a"></span>
+          <span class="node node-b"></span>
+          <span class="node node-c"></span>
+          <span class="node node-d"></span>
+        </div>
+      </section>
+
+      <section class="section ops-ticker reveal" aria-label="Live operational strip" data-module="ticker">
+        <div class="ticker-wrap">
+          <div class="ticker-track">
+            <span data-i18n="ticker.item1">AGENTS ONLINE · 12,482</span>
+            <span data-i18n="ticker.item2">SYSTEM LOAD · 34.2%</span>
+            <span data-i18n="ticker.item3">REMEDIATIONS · 2,109 / HR</span>
+            <span data-i18n="ticker.item4">RISK SCORE · LOW 0.12</span>
+            <span data-i18n="ticker.item1">AGENTS ONLINE · 12,482</span>
+            <span data-i18n="ticker.item2">SYSTEM LOAD · 34.2%</span>
+            <span data-i18n="ticker.item3">REMEDIATIONS · 2,109 / HR</span>
+            <span data-i18n="ticker.item4">RISK SCORE · LOW 0.12</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section trust-strip reveal portal-hide" id="trust" data-module="trust" aria-label="Companies running AI operations">
+        <p data-i18n="trust.title">Built for enterprise AI operations</p>
+        <div class="logo-grid" aria-label="Designed for integration with enterprise stack">
+          <span>AWS</span>
+          <span>Azure</span>
+          <span>Google Cloud</span>
+          <span>Datadog</span>
+          <span>ServiceNow</span>
+          <span>Snowflake</span>
+        </div>
+        <div class="trust-grid">
+          <article class="case-card">
+            <h3 data-i18n="trust.case1Title">Global Banking Group</h3>
+            <p data-i18n="trust.case1Text">Reduced MTTR by 38% across autonomous incident flows.</p>
+            <strong>MTTR -38%</strong>
+          </article>
+          <article class="case-card">
+            <h3 data-i18n="trust.case2Title">Insurance AI Ops</h3>
+            <p data-i18n="trust.case2Text">Increased policy compliance with centralized score monitoring.</p>
+            <strong>Compliance 98.4%</strong>
+          </article>
+          <article class="case-card">
+            <h3 data-i18n="trust.case3Title">Regional Retail Support</h3>
+            <p data-i18n="trust.case3Text">Stabilized multi-agent workflows under peak customer demand.</p>
+            <strong>Stability 9.1/10</strong>
+          </article>
+        </div>
+      </section>
+
+      <section class="section roi-section reveal portal-hide" id="roi" data-module="roi">
+        <div class="section-head">
+          <p class="eyebrow" data-i18n="roi.eyebrow">ROI Calculator</p>
+          <h2 data-i18n="roi.title">Estimate operational gains before rollout</h2>
+          <p class="lead-sm" data-i18n="roi.lead">
+            Model projected impact based on teams, incidents, and current MTTR.
+          </p>
+        </div>
+        <div class="roi-grid">
+          <form id="roi-form" class="card roi-form" aria-label="ROI calculator form">
+            <label>
+              <span data-i18n="roi.f1">Active autonomous teams</span>
+              <input type="number" min="1" value="12" id="roi-teams" />
+            </label>
+            <label>
+              <span data-i18n="roi.f2">Monthly incidents</span>
+              <input type="number" min="1" value="320" id="roi-incidents" />
+            </label>
+            <label>
+              <span data-i18n="roi.f3">Current MTTR (hours)</span>
+              <input type="number" min="1" value="14" id="roi-mttr" />
+            </label>
+            <button type="button" class="btn btn-solid" id="roi-calc" data-i18n="roi.calculate" data-track="roi_calculate">
+              Calculate ROI
+            </button>
+          </form>
+          <article class="card roi-results" id="roi-results" aria-live="polite">
+            <h3 data-i18n="roi.resultsTitle">Projected outcomes</h3>
+            <p><span data-i18n="roi.r1">Hours saved / month</span><strong id="roi-hours">0</strong></p>
+            <p><span data-i18n="roi.r2">Estimated annual savings (USD)</span><strong id="roi-savings">$0</strong></p>
+            <p><span data-i18n="roi.r3">Expected MTTR after Connip</span><strong id="roi-next-mttr">0h</strong></p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section testimonials reveal portal-hide" id="testimonials" data-module="testimonials">
+        <div class="section-head">
+          <p class="eyebrow" data-i18n="testi.eyebrow">Customer stories</p>
+          <h2 data-i18n="testi.title">Short executive recaps from AI Ops leaders</h2>
+        </div>
+        <div class="testi-grid">
+          <article class="case-card video-card">
+            <button class="video-play" type="button" data-track="testimonial_video_1" data-i18n="testi.play">Play recap</button>
+            <h3 data-i18n="testi.c1Title">CTO, Financial Services</h3>
+            <p data-i18n="testi.c1Text">"Connip gave us one control plane for 60+ agents and clear risk ownership."</p>
+          </article>
+          <article class="case-card video-card">
+            <button class="video-play" type="button" data-track="testimonial_video_2" data-i18n="testi.play">Play recap</button>
+            <h3 data-i18n="testi.c2Title">Head of AI Governance</h3>
+            <p data-i18n="testi.c2Text">"Scoring and auditability changed how we approve autonomous workflows."</p>
+          </article>
+          <article class="case-card video-card">
+            <button class="video-play" type="button" data-track="testimonial_video_3" data-i18n="testi.play">Play recap</button>
+            <h3 data-i18n="testi.c3Title">Director of Support Operations</h3>
+            <p data-i18n="testi.c3Text">"We reduced escalations and gained confidence in multi-agent incidents."</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="plataforma" class="section problem" data-module="problem">
+        <div class="problem-layout">
+          <div>
+            <div class="section-head reveal">
+              <p class="phase-tag" data-i18n="problem.phase">Analysis Phase // 02</p>
+              <h2 data-i18n="problem.title">AI adoption accelerated. Governance did not.</h2>
+            </div>
+            <div class="problem-grid">
+              <article class="card reveal">
+                <h3 data-i18n="problem.card1Title">Operational silos</h3>
+                <p data-i18n="problem.card1Text">
+                  Teams run agents in spreadsheets and disconnected tools. Global visibility disappears.
+                </p>
+              </article>
+              <article class="card reveal">
+                <h3 data-i18n="problem.card2Title">Shadow automations</h3>
+                <p data-i18n="problem.card2Text">
+                  Automations emerge without risk standards, audit trail, or clear ownership.
+                </p>
+              </article>
+              <article class="card reveal">
+                <h3 data-i18n="problem.card3Title">No trusted score</h3>
+                <p data-i18n="problem.card3Text">
+                  Without real-time indicators, decision-making becomes guesswork during critical events.
+                </p>
+              </article>
+            </div>
+          </div>
+          <div class="error-shell reveal" role="status" aria-live="polite">
+            <span data-i18n="problem.errorCode">ERROR_STATE_DETECTED</span>
+            <div class="error-lines" aria-hidden="true">
+              <i></i><i></i><i></i><i></i>
+            </div>
+            <p data-i18n="problem.errorText">CRITICAL: Unmanaged Ecosystem</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section positioning" id="positioning" data-module="positioning">
+        <div class="section-head reveal">
+          <p class="eyebrow" data-i18n="position.eyebrow">What Connip is</p>
+          <h2 data-i18n="position.title">Orchestration and governance for autonomous ecosystems</h2>
+        </div>
+        <div class="position-grid">
+          <article class="card reveal">
+            <h3>SIEM for AI</h3>
+            <p data-i18n="position.card1">
+              Consolidate risk signals, incidents, and operational response in one control layer.
+            </p>
+          </article>
+          <article class="card reveal">
+            <h3>FinOps for Agents</h3>
+            <p data-i18n="position.card2">
+              Connect workload, efficiency, and cost to scale agents with economic predictability.
+            </p>
+          </article>
+          <article class="card reveal">
+            <h3>Mission Control</h3>
+            <p data-i18n="position.card3">
+              Coordinate agents, sub-agents, and autonomous teams with explicit ownership.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="capabilities" class="section capabilities" data-module="capabilities">
+        <div class="section-head reveal">
+          <p class="eyebrow" data-i18n="cap.eyebrow">What we deliver</p>
+          <h2 data-i18n="cap.title">Capabilities to move from experimentation to enterprise operation</h2>
+        </div>
+        <div class="cap-grid">
+          <article class="feature reveal">
+            <span class="cap-index">01</span>
+            <h3 data-i18n="cap.card1Title">Complete Agent Visibility</h3>
+            <p data-i18n="cap.card1Text">
+              Global mapping by region, business unit, and squad with performance and risk scores.
+            </p>
+          </article>
+          <article class="feature reveal">
+            <span class="cap-index">02</span>
+            <h3 data-i18n="cap.card2Title">Real-Time Operational Scoring</h3>
+            <p data-i18n="cap.card2Text">
+              Dynamic indicators from critical alerts, processing load, and remediation velocity.
+            </p>
+          </article>
+          <article class="feature reveal">
+            <span class="cap-index">03</span>
+            <h3 data-i18n="cap.card3Title">Intelligent Agent Teams</h3>
+            <p data-i18n="cap.card3Text">
+              Track online agents, active teams, performance indexes, and risk classification.
+            </p>
+          </article>
+          <article class="feature reveal">
+            <span class="cap-index">04</span>
+            <h3 data-i18n="cap.card4Title">Live Operational Feed</h3>
+            <p data-i18n="cap.card4Text">
+              Follow incidents, policy updates, automated scans, and alert resolution in real time.
+            </p>
+          </article>
+          <article class="feature reveal portal-hide">
+            <h3 data-i18n="cap.card5Title">Structured Multi-Agent Governance</h3>
+            <p data-i18n="cap.card5Text">
+              From pilot to enterprise: accountability, operating standards, and continuous control.
+            </p>
+          </article>
+          <article class="feature reveal portal-hide">
+            <h3 data-i18n="cap.card6Title">Executive-Ready Insights</h3>
+            <p data-i18n="cap.card6Text">
+              Decision-ready views for CTOs, governance leaders, risk, and operations.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="framework" class="section framework" data-module="framework">
+        <svg class="tech-grid-bg" viewBox="0 0 1200 360" aria-hidden="true">
+          <defs>
+            <linearGradient id="frameworkGridStroke" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0%" stop-color="rgba(122,180,255,0.0)" />
+              <stop offset="45%" stop-color="rgba(122,180,255,0.45)" />
+              <stop offset="100%" stop-color="rgba(95,247,205,0.0)" />
+            </linearGradient>
+          </defs>
+          <g>
+            <path d="M20 80h1160" />
+            <path d="M20 160h1160" />
+            <path d="M20 240h1160" />
+            <path d="M20 320h1160" />
+            <path d="M120 20v320" />
+            <path d="M320 20v320" />
+            <path d="M520 20v320" />
+            <path d="M720 20v320" />
+            <path d="M920 20v320" />
+          </g>
+        </svg>
+        <div class="section-head reveal">
+          <p class="eyebrow" data-i18n="framework.eyebrow">Control Protocol</p>
+          <h2 data-i18n="framework.title">A deployment framework for governed autonomy</h2>
+          <p class="lead-sm" data-i18n="framework.lead">
+            Connip structures AI operations in progressive phases, from discovery to autonomous maturity.
+          </p>
+        </div>
+
+        <div class="framework-grid stagger-group">
+          <article class="phase-card reveal stagger-item">
+            <span>01</span>
+            <h3 data-i18n="framework.p1Title">Discover</h3>
+            <p data-i18n="framework.p1Text">Map existing agents, owners, business units, and unmanaged automations.</p>
+          </article>
+          <article class="phase-card reveal stagger-item">
+            <span>02</span>
+            <h3 data-i18n="framework.p2Title">Govern</h3>
+            <p data-i18n="framework.p2Text">Apply policy controls, risk scoring, and compliance checkpoints by domain.</p>
+          </article>
+          <article class="phase-card reveal stagger-item">
+            <span>03</span>
+            <h3 data-i18n="framework.p3Title">Optimize</h3>
+            <p data-i18n="framework.p3Text">Track latency, incident velocity, and cost attribution with FinOps precision.</p>
+          </article>
+          <article class="phase-card reveal stagger-item">
+            <span>04</span>
+            <h3 data-i18n="framework.p4Title">Scale</h3>
+            <p data-i18n="framework.p4Text">Expand to multi-region agent teams with auditability and executive visibility.</p>
+          </article>
+        </div>
+
+        <div class="blueprint reveal">
+          <h3 data-i18n="framework.blueprintTitle">Enterprise Architecture Blueprint</h3>
+          <div class="blueprint-layers">
+            <div>
+              <p data-i18n="framework.layer1Title">Control Plane</p>
+              <span data-i18n="framework.layer1Text">Governance · Risk Engine · Policy Runtime</span>
+            </div>
+            <div>
+              <p data-i18n="framework.layer2Title">Operations Plane</p>
+              <span data-i18n="framework.layer2Text">Live Feed · Team Scoring · Incident Response</span>
+            </div>
+            <div>
+              <p data-i18n="framework.layer3Title">Execution Plane</p>
+              <span data-i18n="framework.layer3Text">Agents · Sub-Agents · Autonomous Workflows</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="comparison" class="section comparison portal-hide" data-module="comparison">
+        <svg class="tech-wave-bg" viewBox="0 0 1200 280" aria-hidden="true">
+          <path d="M0 168 Q150 110 300 168 T600 168 T900 168 T1200 168" />
+          <path d="M0 200 Q150 142 300 200 T600 200 T900 200 T1200 200" />
+          <path d="M0 232 Q150 174 300 232 T600 232 T900 232 T1200 232" />
+        </svg>
+        <div class="section-head reveal">
+          <p class="eyebrow" data-i18n="compare.eyebrow">Before vs After</p>
+          <h2 data-i18n="compare.title">What changes when Connip becomes your control layer</h2>
+        </div>
+
+        <div class="comparison-table reveal stagger-group">
+          <div class="row head">
+            <span data-i18n="compare.col1">Dimension</span>
+            <span data-i18n="compare.col2">Without Connip</span>
+            <span data-i18n="compare.col3">With Connip</span>
+          </div>
+          <div class="row stagger-item">
+            <span data-i18n="compare.r1d">Visibility</span>
+            <span data-i18n="compare.r1w">Silo dashboards and spreadsheets</span>
+            <span data-i18n="compare.r1c">Global, segmented operational map</span>
+          </div>
+          <div class="row stagger-item">
+            <span data-i18n="compare.r2d">Governance</span>
+            <span data-i18n="compare.r2w">Manual and inconsistent policy execution</span>
+            <span data-i18n="compare.r2c">Policy-driven orchestration with audit trails</span>
+          </div>
+          <div class="row stagger-item">
+            <span data-i18n="compare.r3d">Incident Response</span>
+            <span data-i18n="compare.r3w">Reactive and fragmented remediation</span>
+            <span data-i18n="compare.r3c">Live feed with structured response workflows</span>
+          </div>
+          <div class="row stagger-item">
+            <span data-i18n="compare.r4d">Executive Decisioning</span>
+            <span data-i18n="compare.r4w">No unified confidence score</span>
+            <span data-i18n="compare.r4c">Risk and performance scoring in real time</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="signal-room" class="section signal-room portal-hide" data-module="signal">
+        <div class="section-head reveal">
+          <p class="eyebrow" data-i18n="signal.eyebrow">Signal Room</p>
+          <h2 data-i18n="signal.title">A visual layer for escalation, policy overrides, and stream quality</h2>
+        </div>
+
+        <div class="signal-layout stagger-group">
+          <article class="signal-panel reveal stagger-item">
+            <header>
+              <p data-i18n="signal.panel1Title">Incident Escalation Timeline</p>
+              <span data-i18n="signal.live">LIVE_STREAM_ACTIVE</span>
+            </header>
+            <ol>
+              <li><b data-i18n="signal.t1Stage">Detection</b><span data-i18n="signal.t1Text">Critical anomaly flagged in South Region routing cluster.</span></li>
+              <li><b data-i18n="signal.t2Stage">Triage</b><span data-i18n="signal.t2Text">Policy engine auto-routes remediation to Team Beta.</span></li>
+              <li><b data-i18n="signal.t3Stage">Override</b><span data-i18n="signal.t3Text">Human-in-the-loop approves temporary model rollback.</span></li>
+              <li><b data-i18n="signal.t4Stage">Recovery</b><span data-i18n="signal.t4Text">Risk score normalized and compliance trace sealed.</span></li>
+            </ol>
+          </article>
+
+          <article class="signal-panel reveal stagger-item">
+            <header>
+              <p data-i18n="signal.panel2Title">Policy Override Console</p>
+              <span data-i18n="signal.secure">SECURE_CHANNEL</span>
+            </header>
+            <pre aria-label="Policy override console logs">> POLICY_CHECKPOINT: ai-risk-region-eu
+> STATUS: WARNING_THRESHOLD_CROSSED
+> ACTION: ROUTE_TO_HUMAN_ESCALATION
+> OVERRIDE: APPROVED_BY_GOVERNANCE_LEAD
+> TRACE_ID: CN-84A2-FF19</pre>
+          </article>
+
+          <article class="signal-panel reveal stagger-item">
+            <header>
+              <p data-i18n="signal.panel3Title">Autonomy Integrity Matrix</p>
+              <span data-i18n="signal.integrity">INTEGRITY_OK</span>
+            </header>
+            <div class="integrity-grid" aria-hidden="true">
+              <span></span><span></span><span></span><span></span><span></span><span></span>
+              <span></span><span></span><span></span><span></span><span></span><span></span>
+              <span></span><span></span><span></span><span></span><span></span><span></span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="resources" class="section resources portal-hide" data-module="resources">
+        <div class="section-head reveal">
+          <p class="eyebrow" data-i18n="resources.eyebrow">Executive Resources</p>
+          <h2 data-i18n="resources.title">Briefings and assets to accelerate enterprise adoption</h2>
+        </div>
+        <div class="resource-grid stagger-group">
+          <article class="resource-card reveal stagger-item">
+            <h3 data-i18n="resources.c1Title">AI Governance Brief</h3>
+            <p data-i18n="resources.c1Text">A practical guide for policy, accountability, and risk operations.</p>
+            <button class="btn btn-ghost" type="button" data-track="resource_governance" data-i18n="resources.cta">Get brief</button>
+          </article>
+          <article class="resource-card reveal stagger-item">
+            <h3 data-i18n="resources.c2Title">Multi-Agent Operating Model</h3>
+            <p data-i18n="resources.c2Text">Reference model for structuring teams, ownership, and scoring cadence.</p>
+            <button class="btn btn-ghost" type="button" data-track="resource_model" data-i18n="resources.cta">Get brief</button>
+          </article>
+          <article class="resource-card reveal stagger-item">
+            <h3 data-i18n="resources.c3Title">Executive Demo Deck</h3>
+            <p data-i18n="resources.c3Text">A strategic walkthrough for CTO, Risk, and Operations leadership.</p>
+            <button class="btn btn-ghost" type="button" data-track="resource_deck" data-i18n="resources.cta">Get brief</button>
+          </article>
+        </div>
+      </section>
+
+      <section id="global-enterprise" class="section global-enterprise" data-module="enterprise">
+        <div class="portal-ribbon reveal" aria-hidden="true">
+          <span data-i18n="enterprise.ribbon1">Portal Grid</span>
+          <span data-i18n="enterprise.ribbon2">Analysis Layer // 02</span>
+          <span data-i18n="enterprise.ribbon3">Live Organization Map</span>
+        </div>
+        <div class="section-head reveal">
+          <p class="eyebrow" data-i18n="enterprise.eyebrow">Designed for the Global Enterprise</p>
+          <h2 data-i18n="enterprise.title">Verticalized orchestration by leadership function</h2>
+        </div>
+
+        <div class="enterprise-grid stagger-group">
+          <article class="enterprise-card enterprise-card-featured reveal stagger-item">
+            <span class="enterprise-index">01</span>
+            <p class="enterprise-tag" data-i18n="enterprise.c1Tag">IT Leadership</p>
+            <h3 data-i18n="enterprise.c1Title">CTOs Scaling AI</h3>
+            <p data-i18n="enterprise.c1Text">Manage fragmented agent deployments across business units with unified oversight.</p>
+          </article>
+          <article class="enterprise-card reveal stagger-item">
+            <span class="enterprise-index">02</span>
+            <p class="enterprise-tag" data-i18n="enterprise.c2Tag">Operational Excellence</p>
+            <h3 data-i18n="enterprise.c2Title">Multi-Agent Operations</h3>
+            <p data-i18n="enterprise.c2Text">Coordinate high-volume tasks in finance, supply chain, and logistics environments.</p>
+          </article>
+          <article class="enterprise-card reveal stagger-item">
+            <span class="enterprise-index">03</span>
+            <p class="enterprise-tag" data-i18n="enterprise.c3Tag">Compliance</p>
+            <h3 data-i18n="enterprise.c3Title">AI Governance</h3>
+            <p data-i18n="enterprise.c3Text">Enforce data residency and regulatory controls across autonomous interactions.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="executivos" class="section executives portal-hide" data-module="executives">
+        <div class="section-head reveal">
+          <p class="eyebrow" data-i18n="exec.eyebrow">Why this matters</p>
+          <h2 data-i18n="exec.title">Enterprise AI now requires control, not only capability</h2>
+        </div>
+
+        <div class="exec-layout">
+          <article class="card reveal">
+            <h3 data-i18n="exec.cardTitle">Value for leadership</h3>
+            <ul>
+              <li data-i18n="exec.item1">Cross-unit operational control</li>
+              <li data-i18n="exec.item2">Governance with audit-ready accountability</li>
+              <li data-i18n="exec.item3">Risk mitigation with trusted scoring</li>
+              <li data-i18n="exec.item4">Coordination across people and autonomous systems</li>
+            </ul>
+          </article>
+
+          <article class="scoreboard reveal" aria-label="Executive indicators">
+            <div>
+              <p>Incident MTTR</p>
+              <strong>-38%</strong>
+            </div>
+            <div>
+              <p data-i18n="exec.metricVisibility">Operational Visibility</p>
+              <strong>+62%</strong>
+            </div>
+            <div>
+              <p data-i18n="exec.metricCompliance">Policy Compliance</p>
+              <strong>98.4%</strong>
+            </div>
+            <div>
+              <p data-i18n="exec.metricStability">Autonomous Flow Stability</p>
+              <strong>9.1/10</strong>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section ideal-for portal-hide" id="ideal" data-module="ideal">
+        <div class="section-head reveal">
+          <p class="eyebrow" data-i18n="ideal.eyebrow">Ideal for</p>
+          <h2 data-i18n="ideal.title">Organizations treating AI as a governed digital workforce</h2>
+        </div>
+        <div class="ideal-grid">
+          <article class="chip-card reveal" data-i18n="ideal.item1">
+            CTOs scaling AI across business units
+          </article>
+          <article class="chip-card reveal" data-i18n="ideal.item2">
+            Enterprises with multi-agent operations
+          </article>
+          <article class="chip-card reveal" data-i18n="ideal.item3">
+            AI governance and compliance initiatives
+          </article>
+          <article class="chip-card reveal" data-i18n="ideal.item4">
+            DevOps and autonomous workflows tied to SLA
+          </article>
+          <article class="chip-card reveal" data-i18n="ideal.item5">
+            Customer support teams powered by AI agents
+          </article>
+          <article class="chip-card reveal" data-i18n="ideal.item6">
+            Organizations focused on AI risk and cost control
+          </article>
+        </div>
+      </section>
+
+      <section class="section future" id="future" data-module="future">
+        <div class="future-layout">
+          <div class="future-orbital reveal" aria-hidden="true">
+            <span class="ring ring-a"></span>
+            <span class="ring ring-b"></span>
+            <span class="ring ring-c"></span>
+            <span class="node node-core"></span>
+            <span class="node node-a"></span>
+            <span class="node node-b"></span>
+          </div>
+          <div class="section-head reveal">
+            <p class="future-kicker" data-i18n="future.kicker">Future of Work</p>
+            <p class="eyebrow" data-i18n="future.eyebrow">The shift is clear</p>
+            <h2>Unified Human + AI Workforce</h2>
+            <p class="lead-sm" data-i18n="future.lead">
+              Competitive advantage will belong to organizations that orchestrate this ecosystem with precision.
+              Connip is built for that future.
+            </p>
+            <ul class="future-list">
+              <li data-i18n="future.b1">Seamless human-in-the-loop escalation</li>
+              <li data-i18n="future.b2">Dynamic agent team reconfiguration</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section faq portal-hide" id="faq" data-module="faq">
+        <div class="section-head reveal">
+          <p class="eyebrow">FAQ</p>
+          <h2 data-i18n="faq.title">Common questions</h2>
+        </div>
+        <div class="faq-list reveal">
+          <details>
+            <summary data-i18n="faq.q1">Does Connip replace my current tools?</summary>
+            <p data-i18n="faq.a1">
+              No. Connip works as an orchestration and control layer on top of your existing stack.
+            </p>
+          </details>
+          <details>
+            <summary data-i18n="faq.q2">How fast can we get started?</summary>
+            <p data-i18n="faq.a2">Enterprise teams usually launch a pilot in a few weeks.</p>
+          </details>
+          <details>
+            <summary data-i18n="faq.q3">Can it support multiple business units?</summary>
+            <p data-i18n="faq.a3">
+              Yes. It is designed for segmentation by region, business unit, squad, and autonomous team.
+            </p>
+          </details>
+          <details>
+            <summary data-i18n="faq.q4">How does Connip handle security and auditability?</summary>
+            <p data-i18n="faq.a4">
+              Connip centralizes operational events, policy updates, and remediation trails for governance and audit reviews.
+            </p>
+          </details>
+          <details>
+            <summary data-i18n="faq.q5">Does Connip integrate with existing enterprise stacks?</summary>
+            <p data-i18n="faq.a5">
+              Yes. Connip is designed to sit on top of existing tooling, workflows, and organizational structures.
+            </p>
+          </details>
+        </div>
+      </section>
+
+      <section id="contato" class="section cta-final reveal" data-module="contact">
+        <div>
+          <p class="eyebrow" data-i18n="cta.eyebrow">From experimentation to orchestration</p>
+          <h2 data-i18n="cta.title">Take your AI operations to enterprise grade</h2>
+          <p data-i18n="cta.text">
+            If you are scaling autonomous agents and need structure, controlled risk, and coordination,
+            let us talk.
+          </p>
+          <div class="cta-actions">
+            <button class="btn btn-solid" type="button" id="open-calendar-inline" data-track="cta_primary">
+              Schedule Briefing
+            </button>
+          </div>
+        </div>
+
+        <form class="lead-form portal-hide" aria-label="Contact form" id="lead-form" novalidate>
+          <input type="text" name="website" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true" />
+          <input type="hidden" id="utm-source" name="utm_source" />
+          <input type="hidden" id="utm-medium" name="utm_medium" />
+          <input type="hidden" id="utm-campaign" name="utm_campaign" />
+          <input type="hidden" id="utm-content" name="utm_content" />
+          <input type="hidden" id="utm-term" name="utm_term" />
+          <input type="hidden" id="exp-variant" name="exp_variant" />
+          <label>
+            <span data-i18n="form.name">Name</span>
+            <input
+              type="text"
+              name="name"
+              data-i18n-placeholder="form.namePlaceholder"
+              placeholder="Your name"
+              required
+              minlength="2"
+              id="field-name"
+              aria-describedby="error-name"
+            />
+            <small id="error-name" class="field-error" aria-live="polite"></small>
+          </label>
+          <label>
+            <span data-i18n="form.email">Work email</span>
+            <input
+              type="email"
+              name="email"
+              data-i18n-placeholder="form.emailPlaceholder"
+              placeholder="you@company.com"
+              required
+              id="field-email"
+              aria-describedby="error-email"
+            />
+            <small id="error-email" class="field-error" aria-live="polite"></small>
+          </label>
+          <label>
+            <span data-i18n="form.company">Company</span>
+            <input
+              type="text"
+              name="company"
+              data-i18n-placeholder="form.companyPlaceholder"
+              placeholder="Your company"
+              required
+              minlength="2"
+              id="field-company"
+              aria-describedby="error-company"
+            />
+            <small id="error-company" class="field-error" aria-live="polite"></small>
+          </label>
+          <button type="submit" class="btn btn-solid" data-i18n="form.submit" data-track="form_submit">Request demo</button>
+          <p class="form-note" id="form-note" aria-live="polite"></p>
+        </form>
+      </section>
+
+      <aside class="a11y-panel" id="a11y-panel" aria-label="Accessibility controls">
+        <p data-i18n="a11y.title">Accessibility</p>
+        <div>
+          <button id="a11y-contrast" class="a11y-btn" type="button" aria-pressed="false" data-i18n="a11y.contrast" data-track="a11y_contrast">
+            High contrast
+          </button>
+          <button id="a11y-font" class="a11y-btn" type="button" aria-pressed="false" data-i18n="a11y.font" data-track="a11y_font">
+            Large text
+          </button>
+          <button id="a11y-motion" class="a11y-btn" type="button" aria-pressed="false" data-i18n="a11y.motion" data-track="a11y_motion">
+            Reduce motion
+          </button>
+        </div>
+      </aside>
+    </main>
+
+    <section class="footer-prelude section" id="portal" data-module="footer-map">
+      <div class="footer-branding">
+        <div class="footer-meta">
+          <span data-i18n="footer.pill1">Platform Directory</span>
+          <span data-i18n="footer.pill2">Company Nodes</span>
+          <span data-i18n="footer.pill3">Legal & Security</span>
+        </div>
+        <h3>CONNIP Orchestration Layer</h3>
+        <p data-i18n="footer.preludeText">
+          The orchestration and governance platform for organizations operating multi-agent ecosystems.
+        </p>
+      </div>
+      <div class="footer-links-col">
+        <h4 data-i18n="footer.platform">Platform</h4>
+        <a href="#capabilities" data-track="footer_visibility" data-i18n="footer.link1">Visibility</a>
+        <a href="#framework" data-track="footer_governance" data-i18n="footer.link2">Governance</a>
+        <a href="#comparison" data-track="footer_risk" data-i18n="footer.link3">Risk Scoring</a>
+      </div>
+      <div class="footer-links-col">
+        <h4 data-i18n="footer.company">Company</h4>
+        <a href="/security-compliance.html" data-track="footer_about" data-i18n="footer.link4">About Us</a>
+        <a href="#resources" data-track="footer_blog" data-i18n="footer.link5">Blog</a>
+        <a href="#contato" data-track="footer_contact" data-i18n="footer.link6">Contact</a>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p data-i18n="footer.tagline">Connip - Multi-Agent Orchestration Platform</p>
+      <p>
+        <a href="/security-compliance.html" data-track="footer_security" data-i18n="footer.security">Security</a>
+        ·
+        <a href="/status.html" data-track="footer_status" data-i18n="footer.status">Status</a>
+        ·
+        <a href="/privacy-policy.html" data-track="footer_privacy" data-i18n="footer.privacy">PRIVACY_POLICY</a>
+        ·
+        <a href="/terms-of-service.html" data-track="footer_terms" data-i18n="footer.terms">TERMS_OF_SERVICE</a>
+      </p>
+      <p><span data-i18n="footer.rights">CONNIP SYSTEMS INC. ALL RIGHTS RESERVED.</span></p>
+    </footer>
+
+    <div class="modal" id="calendar-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Schedule a demo">
+      <div class="modal-card">
+        <header>
+          <h3 data-i18n="calendar.title">Schedule your Connip demo</h3>
+          <button type="button" id="close-calendar" class="modal-close" aria-label="Close" data-track="calendar_close">✕</button>
+        </header>
+        <p data-i18n="calendar.lead">Pick a time with our product specialists.</p>
+        <iframe
+          id="calendar-embed"
+          src="about:blank"
+          title="Calendar scheduling"
+          loading="lazy"
+          referrerpolicy="no-referrer"
+        ></iframe>
+      </div>
+    </div>
+
+    <aside class="cookie-banner" id="cookie-banner" role="dialog" aria-live="polite" aria-label="Cookie preferences">
+      <p data-i18n="cookie.text">
+        We use analytics cookies to improve experience and measure landing performance.
+      </p>
+      <div>
+        <button type="button" class="btn btn-ghost" id="cookie-decline" data-i18n="cookie.decline" data-track="cookie_decline">
+          Decline
+        </button>
+        <button type="button" class="btn btn-solid" id="cookie-accept" data-i18n="cookie.accept" data-track="cookie_accept">
+          Accept
+        </button>
+      </div>
+    </aside>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Connip",
+        "url": "https://connip.ai",
+        "logo": "https://connip.ai/logo.png",
+        "sameAs": []
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "Connip",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web",
+        "description": "Control layer for enterprise AI agents with orchestration, governance, and operational scoring.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Does Connip replace my current tools?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Connip works as an orchestration and control layer on top of your existing stack."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How fast can we get started?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Enterprise teams usually launch a pilot in a few weeks."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can it support multiple business units?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. It is designed for segmentation by region, business unit, squad, and autonomous team."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does Connip handle security and auditability?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Connip centralizes operational events, policy updates, and remediation trails for governance and audit reviews."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does Connip integrate with existing enterprise stacks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Connip is designed to sit on top of existing tooling, workflows, and organizational structures."
+            }
+          }
+        ]
+      }
+    </script>
+
+    <script src="script.js"></script>
+  </body>
+</html>

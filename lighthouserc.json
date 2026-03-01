@@ -1,0 +1,52 @@
+{
+  "ci": {
+    "collect": {
+      "numberOfRuns": 2,
+      "url": [
+        "http://localhost:8080/",
+        "http://localhost:8080/?lang=es",
+        "http://localhost:8080/?lang=pt-BR"
+      ],
+      "settings": {
+        "preset": "desktop"
+      }
+    },
+    "assert": {
+      "assertions": {
+        "categories:performance": [
+          "error",
+          {
+            "minScore": 0.88
+          }
+        ],
+        "categories:accessibility": [
+          "error",
+          {
+            "minScore": 0.94
+          }
+        ],
+        "largest-contentful-paint": [
+          "error",
+          {
+            "maxNumericValue": 2600
+          }
+        ],
+        "interactive": [
+          "error",
+          {
+            "maxNumericValue": 3500
+          }
+        ],
+        "total-byte-weight": [
+          "warn",
+          {
+            "maxNumericValue": 650000
+          }
+        ]
+      }
+    },
+    "upload": {
+      "target": "temporary-public-storage"
+    }
+  }
+}
